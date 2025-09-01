@@ -1,0 +1,53 @@
+body {
+    text-align: center;
+    background-color: black;
+}
+
+h1 {
+    color: white;
+}
+
+h2 {
+    color: white;
+    text-align: start;
+}
+
+h3 {
+    color: white;
+}
+
+img {
+    width: 230px;
+    height: 300px;
+    border-radius: 70px 70px 70px 70px;
+}
+
+.nigga {
+    color: red;
+    text-align: start;
+}
+
+.yy {
+    color: red;
+    text-align: center;
+}
+
+.pl {
+    color: aquamarine;
+    text-align: center;
+}
+
+.bbbb {
+    color: red;
+    text-align: center;
+}
+
+.lo {
+    font-family: fantasy;
+    font-weight: 170;
+}
+
+.ido {
+    text-align: center;
+    color: coral;
+}
